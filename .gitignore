@@ -1,0 +1,23 @@
+# Raw API data (regenerate with collection scripts)
+data/steamspy_raw.csv
+data/steam_store_raw.csv
+data/games_clean.csv
+
+# Keep the sample dataset
+!data/sample_games_clean.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db

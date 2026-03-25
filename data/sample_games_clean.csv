@@ -1,0 +1,231 @@
+appid,name,developer,publisher,genre,owners_est,review_score,positive,negative,price_usd,average_forever,average_2weeks,release_year,release_month
+10337,Dark Realm,Larian Studios,Larian Studios,Action,439610,85.1,45771,8015,4.99,7533,1016,2018,10
+10466,Frozen Odyssey 1,ConcernedApe,ConcernedApe,Action,10120198,68.5,71444,32854,29.99,7253,784,2021,4
+10864,Shadow Nexus,Mojang,Mojang,Action,2698638,82.3,145277,31245,59.99,1167,73,2020,6
+11109,Frozen Frontier 6,CD PROJEKT RED,CD PROJEKT RED,Action,2114235,93.7,186004,12507,29.99,969,49,2023,10
+11457,Iron Dominion,DeepPlay,DeepPlay,Action,12989934,76.0,40282,12721,9.99,4046,297,2024,6
+11603,Eternal Bastion,Arclight,Arclight,Action,11488026,84.2,75590,14185,39.99,5929,262,2021,7
+11725,Eternal Vanguard,Re-Logic,Re-Logic,Action,5460561,88.3,14904,1975,39.99,9106,602,2018,4
+12070,Shadow Vanguard,Motion Twin,Motion Twin,Action,6657601,85.3,205248,35372,19.99,1636,48,2023,9
+12539,Crimson Bastion,DeepPlay,DeepPlay,Action,6720828,77.5,200565,58229,29.99,1016,16,2018,3
+12581,Wild Horizon,Iron Oak,Iron Oak,Action,6422509,81.0,198808,46634,19.99,5771,842,2024,1
+12727,Stellar Horizon,DeepPlay,DeepPlay,Action,10773554,73.4,1285,466,59.99,9925,1316,2020,9
+13057,Frozen Dominion,Studio Alpha,Studio Alpha,Action,14140868,85.1,88789,15547,14.99,1744,203,2022,9
+13124,Silent Legacy 69,Supergiant Games,Supergiant Games,Action,14762506,92.9,117366,8970,14.99,10169,1449,2018,12
+13526,Eternal Protocol 89,Velvet Engine,Velvet Engine,Action,2174051,79.3,228625,59680,9.99,1821,152,2022,7
+13638,Frozen Protocol,Studio Alpha,Studio Alpha,Action,5249731,73.5,199484,71924,39.99,4728,211,2018,6
+13760,Stellar Frontier,Pixel Forge,Pixel Forge,Action,1211066,79.9,24701,6215,4.99,2512,343,2024,6
+14018,Lost Bastion,Iron Oak,Iron Oak,Action,9066844,74.6,184907,62958,9.99,2585,197,2021,4
+14244,Golden Dominion 14,FromSoftware,FromSoftware,Action,7855373,85.8,24410,4041,19.99,7524,1111,2018,1
+14381,Dark Bastion 2,Iron Oak,Iron Oak,Action,3211175,81.5,197719,44881,9.99,2761,384,2021,9
+14438,Neon Realm 34,DeepPlay,DeepPlay,Action,14258751,73.8,157288,55840,59.99,5091,203,2021,1
+14922,Dark Expedition 8,Velvet Engine,Velvet Engine,Action,13192284,66.2,192927,98505,59.99,6617,517,2019,5
+15314,Lost Citadel,Team Cherry,Team Cherry,Action,979074,72.2,180517,69507,14.99,5221,675,2019,1
+15628,Wild Expedition,Larian Studios,Larian Studios,Action,11348186,78.5,234497,64226,4.99,2677,249,2022,2
+15799,Hollow Dominion 10,Frostbyte,Frostbyte,Action,3446900,89.9,148130,16642,14.99,2762,180,2023,11
+15813,Iron Odyssey,RedShift,RedShift,Action,10441322,93.9,104983,6821,19.99,5914,168,2020,2
+16249,Eternal Chronicle,Iron Oak,Iron Oak,Action,11823441,73.1,202755,74612,29.99,132,16,2020,11
+16714,Shadow Horizon 7,Supergiant Games,Supergiant Games,Action,12475685,79.0,142056,37762,4.99,2229,220,2020,9
+16771,Golden Haven,DeepPlay,DeepPlay,Action,7126422,94.1,21797,1367,39.99,99,11,2023,5
+16999,Neon Chronicle,Cloudfire,Cloudfire,Action,182230,75.2,58804,19393,29.99,5759,730,2022,9
+17195,Eternal Citadel,Motion Twin,Motion Twin,Action,14460193,63.5,119154,68491,59.99,2099,94,2018,6
+17522,Crimson Bastion 32,Larian Studios,Larian Studios,Action,2612974,90.2,83774,9102,39.99,10065,135,2023,6
+17668,Iron Odyssey 30,ConcernedApe,ConcernedApe,Action,13229952,86.9,174331,26281,9.99,9787,1274,2019,4
+17792,Dark Legacy 34,Valve,Valve,Action,11093519,65.5,95886,50505,4.99,3519,286,2023,9
+17893,Lost Forge 25,Team Cherry,Team Cherry,Action,4473786,74.8,170458,57428,29.99,3659,439,2021,10
+18033,Iron Bastion 93,Mojang,Mojang,Action,11911443,67.8,70073,33280,4.99,3698,73,2023,6
+18503,Neon Bastion 87,Velvet Engine,Velvet Engine,Action,8528103,72.2,154627,59538,14.99,3404,366,2022,3
+18896,Hollow Haven,Valve,Valve,Action,10346626,72.5,115541,43826,9.99,3006,210,2022,10
+19015,Iron Legacy 97,Mojang,Mojang,Action,7958746,91.7,81628,7389,29.99,7597,377,2023,11
+19145,Neon Horizon,ConcernedApe,ConcernedApe,Action,5227974,71.4,91690,36728,39.99,10119,967,2024,2
+19254,Crystal Chronicle 90,Larian Studios,Larian Studios,Action,11702885,76.4,160121,49462,39.99,2622,267,2018,2
+19529,Crimson Horizon,Valve,Valve,Action,862524,82.3,57575,12383,19.99,8776,907,2022,10
+19956,Shadow Nexus,ConcernedApe,ConcernedApe,Action,14985617,77.4,222364,64928,39.99,4775,154,2024,8
+20292,Eternal Protocol,Valve,Valve,Action,12868221,82.3,189840,40829,14.99,897,44,2020,6
+20379,Dark Frontier 50,Larian Studios,Larian Studios,Action,6446265,84.1,94378,17844,9.99,761,51,2022,8
+20852,Stellar Vanguard 78,Larian Studios,Larian Studios,Action,9819226,99.0,197484,1995,59.99,5726,812,2020,7
+21321,Golden Chronicle 17,FromSoftware,FromSoftware,Indie,1028891,67.4,154044,74509,2.99,4903,315,2023,11
+21649,Shadow Forge,Neon Games,Neon Games,Indie,61552,79.2,34897,9165,9.99,6930,200,2021,3
+21891,Hollow Realm 7,Pixel Forge,Pixel Forge,Indie,712789,77.3,153688,45133,4.99,2998,429,2021,5
+22388,Crystal Chronicle,Cloudfire,Cloudfire,Indie,475227,79.6,12989,3329,4.99,10235,388,2018,10
+22456,Crimson Citadel,Iron Oak,Iron Oak,Indie,1992590,59.0,79293,55102,9.99,7327,245,2022,12
+22625,Lost Vanguard 88,RedShift,RedShift,Indie,1218589,57.9,113957,82861,0.99,3786,416,2018,10
+22942,Wild Dominion,Team Cherry,Team Cherry,Indie,1674809,94.5,20394,1188,0.99,4089,286,2020,2
+23167,Frozen Nexus 62,Arclight,Arclight,Indie,226331,65.3,157428,83657,6.99,7029,498,2023,9
+23415,Crystal Nexus,ConcernedApe,ConcernedApe,Indie,1736690,88.5,124577,16189,6.99,3683,163,2018,5
+23737,Golden Horizon,Mojang,Mojang,Indie,799798,65.0,166182,89484,14.99,2138,260,2020,5
+23752,Wild Vanguard,Supergiant Games,Supergiant Games,Indie,1993231,65.5,82916,43674,9.99,7164,561,2024,4
+24167,Iron Dominion 35,Motion Twin,Motion Twin,Indie,200147,65.2,126176,67346,0.99,4717,397,2021,12
+24333,Crystal Frontier 36,DeepPlay,DeepPlay,Indie,488473,65.5,66167,34852,4.99,3167,361,2024,12
+24713,Ancient Odyssey,Motion Twin,Motion Twin,Indie,1599271,74.2,75552,26271,9.99,3133,189,2020,1
+24750,Shadow Haven,Re-Logic,Re-Logic,Indie,617654,81.8,54197,12059,9.99,6977,805,2018,1
+24934,Ancient Chronicle 39,Neon Games,Neon Games,Indie,112744,68.7,23569,10739,2.99,4086,83,2023,11
+24987,Hollow Horizon,FromSoftware,FromSoftware,Indie,253410,73.7,160846,57399,2.99,6339,765,2019,9
+25437,Ancient Frontier,Pixel Forge,Pixel Forge,Indie,904321,63.6,33120,18956,9.99,9304,363,2019,5
+25485,Lost Bastion,ConcernedApe,ConcernedApe,Indie,10611,66.7,164361,82058,2.99,2948,125,2023,5
+25630,Dark Chronicle 77,Pixel Forge,Pixel Forge,Indie,1241878,83.3,237868,47689,14.99,2515,77,2020,3
+26023,Stellar Haven,Team Cherry,Team Cherry,Indie,1936880,66.0,43063,22184,9.99,4694,246,2021,5
+26339,Dark Nexus,Re-Logic,Re-Logic,Indie,1870254,70.4,33743,14188,0.99,2379,248,2024,10
+26486,Neon Bastion 12,Re-Logic,Re-Logic,Indie,89371,84.8,77931,13969,9.99,5246,530,2020,3
+26736,Dark Haven,Motion Twin,Motion Twin,Indie,861368,64.6,111733,61229,4.99,4094,324,2023,7
+26875,Hollow Forge,Motion Twin,Motion Twin,Indie,248105,78.5,166383,45571,4.99,9270,1163,2018,11
+27150,Lost Realm 78,Supergiant Games,Supergiant Games,Indie,1310757,75.2,80293,26480,4.99,2845,80,2020,8
+27569,Lost Bastion 64,ConcernedApe,ConcernedApe,Indie,1493522,58.4,168687,120161,2.99,176,11,2019,2
+28056,Stellar Vanguard 9,Mojang,Mojang,Indie,617078,72.9,180521,67108,14.99,2567,223,2021,4
+28207,Frozen Bastion,Re-Logic,Re-Logic,Indie,717770,95.5,254268,11982,6.99,3176,32,2023,5
+28293,Frozen Forge,RedShift,RedShift,Indie,1134485,69.4,137284,60532,6.99,4655,256,2019,12
+28700,Hollow Realm,Cloudfire,Cloudfire,Indie,96535,76.3,189243,58782,6.99,7475,923,2021,11
+29012,Lost Haven 34,Cloudfire,Cloudfire,Indie,1828893,64.1,153590,86021,4.99,199,6,2024,11
+29195,Iron Bastion 98,FromSoftware,FromSoftware,Indie,1457706,69.2,29173,12985,9.99,8654,1119,2024,9
+29454,Hollow Chronicle,Iron Oak,Iron Oak,Indie,80285,78.0,117560,33159,9.99,10652,1220,2021,2
+29926,Neon Expedition,Team Cherry,Team Cherry,Indie,101450,76.6,22575,6897,0.99,3145,196,2019,4
+30028,Hollow Odyssey,Arclight,Arclight,Indie,372147,67.0,84630,41684,2.99,5011,459,2019,8
+30498,Wild Forge,Frostbyte,Frostbyte,Indie,1894973,63.0,180573,106051,6.99,1586,113,2020,10
+30741,Silent Bastion,Studio Alpha,Studio Alpha,Indie,422788,89.4,178794,21200,4.99,6523,590,2023,5
+30755,Frozen Nexus,RedShift,RedShift,Indie,1819177,77.3,19914,5849,9.99,9691,1107,2024,5
+31090,Crimson Haven,Frostbyte,Frostbyte,Indie,1307103,67.3,48295,23466,2.99,6325,863,2023,1
+31286,Stellar Protocol 22,CD PROJEKT RED,CD PROJEKT RED,RPG,3074374,86.2,147698,23646,19.99,8364,289,2019,9
+31427,Silent Nexus,FromSoftware,FromSoftware,RPG,9953303,89.4,35338,4190,59.99,1648,239,2024,11
+31483,Neon Citadel,Re-Logic,Re-Logic,RPG,517032,80.7,52330,12516,49.99,4960,516,2023,5
+31683,Eternal Vanguard,ConcernedApe,ConcernedApe,RPG,22693757,88.1,259356,35033,14.99,3739,356,2023,2
+31902,Ancient Forge,Motion Twin,Motion Twin,RPG,4740138,74.8,14630,4929,14.99,3228,254,2018,4
+32255,Crystal Haven,CD PROJEKT RED,CD PROJEKT RED,RPG,19757871,93.5,48587,3378,49.99,9688,931,2020,1
+32385,Shadow Frontier 59,FromSoftware,FromSoftware,RPG,3383787,99.0,190712,1927,39.99,6528,958,2020,1
+32441,Silent Nexus,Pixel Forge,Pixel Forge,RPG,21582028,89.6,156713,18191,24.99,2813,77,2022,4
+32751,Stellar Odyssey 15,Cloudfire,Cloudfire,RPG,7868138,79.9,61850,15560,24.99,8524,796,2020,3
+33099,Stellar Legacy 61,Larian Studios,Larian Studios,RPG,4472582,73.3,124462,45337,9.99,215,10,2019,12
+33338,Shadow Haven,Team Cherry,Team Cherry,RPG,17271408,83.3,197446,39585,39.99,5568,792,2018,12
+33363,Ancient Odyssey,Pixel Forge,Pixel Forge,RPG,16121965,91.0,211669,20935,9.99,895,19,2022,3
+33672,Silent Bastion,Iron Oak,Iron Oak,RPG,12831030,97.9,272371,5843,39.99,3543,286,2021,2
+34075,Wild Odyssey,Valve,Valve,RPG,14480752,83.9,199525,38289,24.99,4432,497,2020,7
+34163,Stellar Realm,Cloudfire,Cloudfire,RPG,2302620,78.8,35306,9499,59.99,1048,24,2023,6
+34460,Iron Legacy,Frostbyte,Frostbyte,RPG,22531914,70.6,156583,65207,39.99,8892,986,2020,10
+34578,Crystal Nexus,Re-Logic,Re-Logic,RPG,22086413,89.9,51051,5736,19.99,4026,353,2018,5
+34875,Ancient Citadel,Studio Alpha,Studio Alpha,RPG,20484478,97.1,91894,2745,9.99,3274,382,2020,6
+35221,Iron Chronicle,ConcernedApe,ConcernedApe,RPG,2384899,72.1,11624,4499,49.99,994,83,2021,7
+35600,Frozen Haven,Supergiant Games,Supergiant Games,RPG,19095279,89.1,23289,2850,39.99,7665,368,2023,7
+35720,Dark Frontier,Frostbyte,Frostbyte,RPG,11632079,80.8,120030,28522,14.99,7374,686,2022,11
+36036,Ancient Chronicle,Larian Studios,Larian Studios,RPG,307935,85.2,114180,19835,9.99,3255,87,2021,12
+36406,Hollow Horizon,Studio Alpha,Studio Alpha,RPG,16836018,83.1,154345,31390,24.99,842,110,2018,7
+36576,Silent Vanguard 12,ConcernedApe,ConcernedApe,RPG,19290100,79.5,168860,43543,49.99,277,15,2024,10
+36809,Crystal Dominion 10,Valve,Valve,RPG,8214346,79.7,167370,42631,14.99,5675,371,2020,12
+37080,Ancient Nexus 10,Mojang,Mojang,Strategy,17854143,88.6,68649,8833,14.99,2716,82,2019,3
+37180,Iron Citadel 41,Mojang,Mojang,Strategy,15617681,88.3,207862,27543,59.99,7713,1029,2023,11
+37267,Dark Dominion 10,Neon Games,Neon Games,Strategy,2341306,77.7,22921,6579,59.99,3786,77,2021,8
+37607,Hollow Horizon 84,Neon Games,Neon Games,Strategy,20686257,80.3,161908,39721,14.99,5034,441,2024,12
+37713,Wild Chronicle,Team Cherry,Team Cherry,Strategy,20350627,84.9,46112,8202,39.99,9007,1145,2023,2
+38085,Wild Expedition,Valve,Valve,Strategy,14794548,86.6,72118,11160,59.99,4109,569,2021,7
+38418,Lost Expedition,Valve,Valve,Strategy,2261634,75.6,99919,32249,39.99,7639,778,2022,3
+38897,Neon Bastion 17,Motion Twin,Motion Twin,Strategy,10459649,94.4,194037,11511,39.99,1554,169,2018,5
+39250,Crystal Chronicle,Velvet Engine,Velvet Engine,Strategy,21726995,87.8,142221,19763,14.99,2077,83,2024,8
+39411,Frozen Forge,Cloudfire,Cloudfire,Strategy,17085239,91.2,251806,24298,14.99,488,27,2024,10
+39513,Crystal Protocol,ConcernedApe,ConcernedApe,Strategy,24248885,76.6,95431,29153,19.99,10275,981,2024,12
+39937,Stellar Forge 26,Team Cherry,Team Cherry,Strategy,6560102,85.2,254845,44269,59.99,10939,816,2020,7
+40357,Crimson Chronicle,Pixel Forge,Pixel Forge,Strategy,8438715,68.5,36877,16959,19.99,7206,592,2018,5
+40830,Neon Protocol,Neon Games,Neon Games,Strategy,14729143,74.9,87229,29232,19.99,8580,1148,2018,7
+41037,Crimson Vanguard,Cloudfire,Cloudfire,Strategy,12629981,76.7,134867,40971,14.99,8401,245,2020,8
+41362,Neon Legacy 31,Team Cherry,Team Cherry,Strategy,2708375,74.5,84270,28845,9.99,8750,759,2023,10
+41526,Wild Protocol,Studio Alpha,Studio Alpha,Strategy,1652205,73.5,24239,8740,14.99,1200,164,2022,9
+41903,Stellar Dominion,Pixel Forge,Pixel Forge,Strategy,9823466,77.4,143210,41817,19.99,2600,177,2023,11
+42182,Crystal Vanguard,CD PROJEKT RED,CD PROJEKT RED,Strategy,13151453,98.6,193026,2741,9.99,3066,37,2024,2
+42245,Golden Haven,ConcernedApe,ConcernedApe,Strategy,4526483,74.4,213020,73298,39.99,3577,357,2024,11
+42670,Stellar Forge 70,Frostbyte,Frostbyte,Simulation,2167302,91.2,96435,9306,19.99,557,21,2018,6
+42922,Shadow Legacy 56,Valve,Valve,Simulation,1278789,90.4,90619,9624,29.99,3309,432,2018,11
+43387,Crimson Legacy 11,Arclight,Arclight,Simulation,24991267,87.4,85648,12348,49.99,5607,446,2024,9
+43617,Golden Forge,Mojang,Mojang,Simulation,18353083,78.1,42049,11791,19.99,904,92,2020,8
+43854,Iron Protocol 87,FromSoftware,FromSoftware,Simulation,15053181,76.3,174028,54056,39.99,2942,433,2018,2
+43945,Iron Forge 5,CD PROJEKT RED,CD PROJEKT RED,Simulation,4840883,89.8,206340,23438,9.99,451,8,2024,11
+44264,Crystal Legacy,Arclight,Arclight,Simulation,22835541,79.5,32086,8274,19.99,6204,521,2021,6
+44369,Frozen Odyssey,Velvet Engine,Velvet Engine,Simulation,17422648,85.6,252115,42413,59.99,1360,161,2023,8
+44630,Golden Legacy,CD PROJEKT RED,CD PROJEKT RED,Simulation,4165029,78.1,182297,51119,24.99,10656,1315,2024,6
+44788,Crystal Nexus,Cloudfire,Cloudfire,Simulation,5334999,91.2,83286,8037,29.99,9117,740,2018,4
+44982,Stellar Forge 74,Supergiant Games,Supergiant Games,Simulation,15733537,85.6,38734,6517,39.99,784,51,2023,12
+45029,Ancient Nexus 56,Re-Logic,Re-Logic,Simulation,10687683,85.9,202694,33272,19.99,5225,430,2019,9
+45296,Crystal Bastion 36,Arclight,Arclight,Simulation,4216155,84.0,99339,18922,9.99,3856,546,2020,2
+45370,Wild Expedition 78,DeepPlay,DeepPlay,Simulation,20666791,88.1,232181,31362,29.99,7254,673,2022,3
+45552,Hollow Horizon,Studio Alpha,Studio Alpha,Simulation,1002056,82.2,114097,24708,9.99,7137,837,2021,10
+45710,Neon Haven,ConcernedApe,ConcernedApe,Simulation,16254939,75.4,160571,52388,29.99,3167,64,2018,3
+45894,Lost Dominion,Motion Twin,Motion Twin,Simulation,10538528,87.3,158120,23003,19.99,10962,310,2020,9
+45966,Crystal Citadel 42,Larian Studios,Larian Studios,Simulation,15135938,91.7,46590,4217,29.99,636,90,2024,10
+46454,Neon Protocol,Pixel Forge,Pixel Forge,Adventure,12118527,73.9,199466,70448,29.99,4898,651,2021,1
+46587,Shadow Protocol,Supergiant Games,Supergiant Games,Adventure,9806890,68.7,18237,8310,9.99,2884,270,2024,11
+46652,Stellar Odyssey,CD PROJEKT RED,CD PROJEKT RED,Adventure,2267055,87.6,168109,23797,19.99,562,9,2022,4
+46920,Iron Nexus,Motion Twin,Motion Twin,Adventure,12844572,71.4,44511,17830,19.99,1367,32,2020,6
+47238,Ancient Dominion 41,Team Cherry,Team Cherry,Adventure,6754157,81.1,141648,33011,29.99,8746,723,2019,10
+47331,Golden Expedition,Supergiant Games,Supergiant Games,Adventure,10363161,85.7,134492,22442,19.99,6637,537,2022,9
+47758,Frozen Haven,Studio Alpha,Studio Alpha,Adventure,6200018,78.0,125861,35500,4.99,8520,950,2023,11
+48103,Crimson Citadel,Mojang,Mojang,Adventure,13041837,83.9,100132,19216,59.99,7975,731,2019,9
+48533,Neon Protocol 61,Velvet Engine,Velvet Engine,Adventure,4083384,68.1,6795,3183,39.99,4476,307,2021,12
+48989,Neon Dominion 59,Team Cherry,Team Cherry,Adventure,12365300,83.9,60780,11664,59.99,5749,508,2023,8
+49466,Shadow Frontier 39,Motion Twin,Motion Twin,Adventure,5763294,75.2,104265,34386,29.99,6433,237,2019,5
+49870,Shadow Legacy,Arclight,Arclight,Adventure,11846275,61.6,157959,98469,14.99,3107,182,2024,12
+50158,Wild Odyssey 28,ConcernedApe,ConcernedApe,Adventure,6639156,95.8,145932,6398,19.99,550,79,2018,6
+50271,Crystal Frontier,Re-Logic,Re-Logic,Adventure,9055838,69.8,205706,89003,59.99,7108,207,2022,12
+50744,Neon Bastion 61,DeepPlay,DeepPlay,Adventure,3806141,87.1,215768,31957,29.99,1179,139,2018,9
+50998,Crystal Protocol 5,Re-Logic,Re-Logic,Adventure,3366315,87.1,131215,19434,39.99,3643,365,2024,2
+51475,Dark Odyssey,Neon Games,Neon Games,Adventure,7030946,93.9,195489,12700,9.99,9179,331,2023,5
+51539,Shadow Frontier 43,ConcernedApe,ConcernedApe,Adventure,4794152,87.3,248713,36182,14.99,5919,796,2019,9
+51632,Frozen Citadel,DeepPlay,DeepPlay,Adventure,7719307,82.3,145500,31293,39.99,8660,774,2024,4
+51849,Eternal Frontier,Valve,Valve,Adventure,7195669,78.1,35555,9970,59.99,4315,100,2019,8
+52055,Hollow Odyssey,Iron Oak,Iron Oak,Adventure,7514978,89.4,5404,641,9.99,3014,181,2019,1
+52416,Crystal Frontier 62,Mojang,Mojang,Adventure,14914836,82.8,135040,28052,29.99,7588,754,2020,6
+52504,Wild Nexus,RedShift,RedShift,Casual,1573113,82.2,202950,43949,6.99,8292,1013,2024,4
+52917,Crystal Expedition,Team Cherry,Team Cherry,Casual,1107067,78.1,148178,41551,0.99,883,78,2018,9
+53011,Ancient Protocol,ConcernedApe,ConcernedApe,Casual,1796987,77.1,197635,58701,4.99,1014,82,2024,1
+53309,Frozen Legacy,Velvet Engine,Velvet Engine,Casual,1176882,75.2,121537,40082,0.99,7617,498,2024,1
+53495,Iron Horizon,Larian Studios,Larian Studios,Casual,138714,85.0,210418,37133,14.99,405,27,2024,3
+53950,Neon Protocol,Motion Twin,Motion Twin,Casual,792785,66.2,187212,95586,6.99,1369,178,2018,3
+54074,Iron Chronicle,ConcernedApe,ConcernedApe,Casual,1590823,58.4,166729,118767,0.99,4058,256,2019,4
+54563,Lost Legacy,Velvet Engine,Velvet Engine,Casual,1610348,70.3,154555,65297,14.99,6302,889,2018,4
+54801,Stellar Odyssey,Cloudfire,Cloudfire,Casual,1414335,87.5,184583,26369,9.99,4969,425,2024,1
+55280,Neon Odyssey,RedShift,RedShift,Casual,1213190,71.4,120073,48097,14.99,2475,328,2023,9
+55575,Crimson Protocol,FromSoftware,FromSoftware,Casual,1849893,84.0,244839,46636,9.99,5499,803,2023,11
+55798,Silent Vanguard,Frostbyte,Frostbyte,Casual,317932,75.1,72437,24018,6.99,7938,605,2024,4
+56045,Silent Dominion,ConcernedApe,ConcernedApe,Casual,1184408,66.2,134844,68849,0.99,2459,94,2023,2
+56425,Crystal Haven,Motion Twin,Motion Twin,Casual,113080,70.6,14673,6111,2.99,8948,325,2024,10
+56899,Golden Frontier,Mojang,Mojang,Casual,640831,98.5,60633,924,4.99,8910,1030,2019,12
+57031,Stellar Horizon,CD PROJEKT RED,CD PROJEKT RED,Racing,5415804,87.1,173874,25752,29.99,5264,530,2020,5
+57091,Dark Odyssey,Cloudfire,Cloudfire,Racing,12140088,83.6,162523,31883,59.99,3484,57,2024,4
+57400,Stellar Bastion 44,Supergiant Games,Supergiant Games,Racing,12099795,66.9,53491,26466,29.99,2004,84,2022,4
+57541,Hollow Chronicle 70,Motion Twin,Motion Twin,Racing,13804025,76.8,185592,56065,59.99,1828,221,2019,3
+57879,Ancient Citadel,Larian Studios,Larian Studios,Racing,8810328,57.8,22553,16467,4.99,8951,926,2024,1
+57923,Dark Realm,Larian Studios,Larian Studios,Racing,2553857,60.4,153046,100342,39.99,6361,77,2022,9
+58073,Ancient Frontier,Team Cherry,Team Cherry,Racing,4829835,65.3,147443,78351,29.99,8005,1099,2018,2
+58352,Wild Citadel 84,Frostbyte,Frostbyte,Racing,13697027,75.1,159906,53019,14.99,4850,213,2023,4
+58801,Golden Chronicle,Studio Alpha,Studio Alpha,Sports,12763735,63.9,135807,76725,39.99,3760,328,2018,11
+59243,Hollow Odyssey,Re-Logic,Re-Logic,Sports,10839748,77.1,38586,11461,19.99,9513,1319,2019,4
+59291,Crystal Expedition,Studio Alpha,Studio Alpha,Sports,4723878,85.3,252053,43438,39.99,7335,257,2024,6
+59721,Neon Nexus 89,Valve,Valve,Sports,13792456,78.4,98882,27244,39.99,6089,785,2023,9
+60101,Frozen Nexus,Valve,Valve,Sports,8421909,86.5,156892,24487,4.99,653,46,2024,2
+60415,Wild Expedition,DeepPlay,DeepPlay,Sports,12998097,68.0,160662,75606,19.99,4970,297,2021,7
+60468,Golden Forge,Cloudfire,Cloudfire,Sports,10398652,66.4,85828,43432,59.99,7133,153,2019,7
+60532,Stellar Forge,Motion Twin,Motion Twin,Puzzle,107161,82.5,44259,9389,4.99,1498,54,2021,9
+60587,Golden Horizon,Pixel Forge,Pixel Forge,Puzzle,9318265,70.4,119781,50363,14.99,8837,103,2021,7
+60721,Neon Odyssey,Arclight,Arclight,Puzzle,8762683,67.6,106760,51169,29.99,2735,83,2019,7
+60770,Dark Forge,Frostbyte,Frostbyte,Puzzle,4242820,92.4,240233,19760,14.99,6878,257,2018,3
+61097,Iron Chronicle 41,Supergiant Games,Supergiant Games,Puzzle,13510164,83.3,59491,11927,19.99,3342,315,2023,4
+61256,Lost Horizon,CD PROJEKT RED,CD PROJEKT RED,Puzzle,11679456,84.0,106806,20344,39.99,3634,178,2024,7
+61569,Silent Citadel 53,Pixel Forge,Pixel Forge,Puzzle,3038677,71.6,173323,68749,29.99,9711,382,2024,5
+61923,Hollow Expedition,Pixel Forge,Pixel Forge,Puzzle,2355038,78.3,99392,27546,19.99,2743,86,2021,7
+62138,Wild Horizon,Mojang,Mojang,Puzzle,8519549,93.5,18068,1257,29.99,9192,554,2024,9
+62541,Crimson Dominion 56,FromSoftware,FromSoftware,Puzzle,11052724,79.1,69021,18238,9.99,6971,112,2023,11
+62605,Hollow Nexus,FromSoftware,FromSoftware,Free-to-Play,1915698,65.4,191359,101240,0.0,5781,523,2021,6
+62968,Iron Odyssey,Cloudfire,Cloudfire,Free-to-Play,67671380,73.2,9462,3465,0.0,5043,259,2018,2
+63379,Dark Citadel,Iron Oak,Iron Oak,Free-to-Play,28265262,71.1,168693,68569,0.0,3308,172,2024,12
+63444,Hollow Frontier 81,Larian Studios,Larian Studios,Free-to-Play,22559232,82.4,105414,22516,0.0,5673,495,2020,9
+63548,Crystal Odyssey 9,Velvet Engine,Velvet Engine,Free-to-Play,25516429,73.7,76282,27222,0.0,4714,330,2018,12
+63853,Wild Citadel,Arclight,Arclight,Free-to-Play,14156928,78.5,221004,60530,0.0,2045,113,2021,2
+64190,Eternal Expedition,Frostbyte,Frostbyte,Free-to-Play,42564387,68.9,125716,56746,0.0,3599,266,2019,11
+64544,Neon Forge,Team Cherry,Team Cherry,Free-to-Play,18478165,64.0,80083,45047,0.0,3039,108,2023,3
+64848,Silent Haven,Valve,Valve,Free-to-Play,52000679,64.3,58431,32443,0.0,5492,431,2019,3
+65301,Neon Bastion,Supergiant Games,Supergiant Games,Free-to-Play,48689421,81.6,207365,46759,0.0,1534,190,2022,9
+65674,Crimson Haven,DeepPlay,DeepPlay,Free-to-Play,60072772,72.9,84323,31347,0.0,3066,148,2022,5
+66079,Silent Nexus,Motion Twin,Motion Twin,Free-to-Play,66979831,73.6,43722,15683,0.0,5987,284,2022,6
+66457,Silent Citadel,CD PROJEKT RED,CD PROJEKT RED,Early Access,1150785,58.8,76338,53489,6.99,2870,430,2021,5
+66910,Wild Forge,Mojang,Mojang,Early Access,1631617,86.4,95114,14972,0.99,9077,837,2020,12
+66991,Frozen Odyssey 66,Frostbyte,Frostbyte,Early Access,1711095,70.1,103340,44079,2.99,6112,205,2023,5
+67461,Golden Citadel,Cloudfire,Cloudfire,Early Access,1714558,64.4,139003,76841,14.99,9066,1350,2024,11
+67545,Hollow Legacy,FromSoftware,FromSoftware,Early Access,680485,83.7,214830,41837,14.99,1614,159,2023,7
+68005,Frozen Realm 94,Valve,Valve,Early Access,849839,66.9,97620,48300,0.99,6972,926,2021,8
+68062,Shadow Dominion 44,Supergiant Games,Supergiant Games,Early Access,966437,74.6,209060,71182,14.99,4198,610,2024,4
+68352,Lost Bastion 59,Neon Games,Neon Games,Early Access,278875,66.6,169500,85006,9.99,7890,1066,2024,1
